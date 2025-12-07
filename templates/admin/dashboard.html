@@ -1,0 +1,40 @@
+{% extends "base.html" %} {% block body %}
+
+<div class="doctor-dashboard-bg">
+  <div class="page-wrapper-doctor">
+    <div class="login-card-doctor button-menu">
+      <h2>Admin Dashboard</h2>
+
+      <div class="button-menu">
+        <a href="{{url_for('admin_doctors')}}" class="btn btn-primary"
+          >Manage Doctors</a
+        >
+        <a href="{{url_for('admin_patients')}}" class="btn btn-primary"
+          >Manage Patients</a
+        >
+        <a href="{{url_for('admin_appointments')}}" class="btn btn-primary"
+          >Manage Appointments</a
+        >
+      </div>
+
+      <div class="stats-container">
+        <div class="stats-card">
+          <h3>{{total_doctors}}</h3>
+          <p>Total Doctors</p>
+        </div>
+        <div class="stats-card">
+          <h3>{{total_patients}}</h3>
+          <p>Total Patients</p>
+        </div>
+        <div class="stats-card">
+          <h3>{{total_appointments}}</h3>
+          <p>Total Appointments</p>
+        </div>
+      </div>
+
+      <a href="/" class="btn btn-success">&#xF284;Back Home</a>
+    </div>
+  </div>
+</div>
+
+{% endblock %}

@@ -1,0 +1,30 @@
+{% extends "base.html" %} {% block body %}
+
+<h2>Patient Medical History</h2>
+
+<table border="1" cellpadding="8" class="medical-history-table">
+  <tr>
+    <th>Appointment ID</th>
+    <th>Date</th>
+    <th>Doctor</th>
+    <th>Diagnosis</th>
+    <th class="prescription-col">Prescription</th>
+  </tr>
+
+  {% for item in history %}
+  <tr>
+    <td>{{ item.appointment_id }}</td>
+    <td>{{ item.date }}</td>
+    <td>{{ item.doctor_name }}</td>
+    <td>{{ item.diagnosis }}</td>
+    <td class="prescription-col">{{ item.prescription }}</td>
+  </tr>
+  {% endfor %}
+</table>
+
+<br />
+<a href="{{ url_for('admin_patients') }}" class="btn btn-secondary">
+  ← Back to Patients
+</a>
+
+{% endblock %}

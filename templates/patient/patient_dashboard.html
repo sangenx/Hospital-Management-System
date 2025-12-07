@@ -1,0 +1,70 @@
+{% extends "base.html" %} {% block body %}
+
+{% with messages = get_flashed_messages(with_categories=true) %}
+  {% if messages %}
+    {% for category, message in messages %}
+      <div class="alert alert-{{ category }}" style="padding:10px; margin-bottom:10px; border-radius:5px;">
+        {{ message }}
+      </div>
+    {% endfor %}
+  {% endif %}
+{% endwith %}
+
+
+<div class="patient-dashboard-bg">
+  <div class="container-patient-dashboard">
+    <h2>Welcome, {{patient.name}}</h2>
+    <br />
+    <a href="{{url_for('book_appointment')}}" class="btn btn-primary"
+      >Book Appointment</a
+    ><br /><br />
+
+    <a href="{{url_for('view_patient_history')}}" class="btn btn-primary"
+      >View Medical History</a
+    ><br><br>
+
+        <table class="table table-bordered" style="background: white;">
+      <tr>
+        <th>Doctor</th>
+        <th>Date</th>
+        <th>Time</th>
+        <th>Status</th>
+        <th>Action</th>
+      </tr>
+
+      {% for a in appointments %}
+      <tr>
+        <td>{{ a.doctor_name }}</td>
+        <td>{{ a.date }}</td>
+        <td>{{ a.time }}</td>
+        <td>
+          {% if a.status == 'Pending' %}
+            <span style="color: orange;">Pending</span>
+          {% elif a.status == 'Completed' %}
+            <span style="color: green;">Completed</span>
+          {% elif a.status == 'Cancelled' %}
+            <span style="color: red;">Cancelled</span>
+          {% else %}
+            <span style="color: blue;">Booked</span>
+          {% endif %}
+        </td>
+
+        <td>
+          {% if a.status != 'Cancelled' and a.status != 'Completed' %}
+            <a href="{{url_for('cancel_appointment', appointment_id=a.id)}}"
+               class="btn btn-danger btn-sm">Cancel</a>
+          {% else %}
+            ---
+          {% endif %}
+        </td>
+      </tr>
+      {% endfor %}
+    </table>
+
+    <div>
+      <a href="{{url_for('patient_logout')}}" class="dash btn logout-btn"> &#xF284; Logout</a>
+    </div>
+  </div>
+</div>
+
+{% endblock %}

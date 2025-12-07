@@ -1,0 +1,40 @@
+{% extends "base.html" %} {% block body %}
+
+<div class="edit-doctor-bg">
+  <div class="container-admin">
+    <h2>Edit Doctor</h2>
+
+    <form method="POST">
+      <label>Name</label>
+      <input
+        type="text"
+        name="name"
+        value="{{doctor_name}}"
+        required
+      /><br /><br />
+
+      <label>Specialization</label>
+      <input
+        type="text"
+        name="specialization"
+        value="{{doctor.specializatio}}"
+        required
+      /><br />
+      <br />
+
+      <button type="submit">Update</button>
+    </form>
+
+    <br />
+    <div>
+      <a
+        href="{{url_for('admin_doctors')}}"
+        class="btn btn-outline-secondary btn-sm backbutton"
+      >
+       &#xF284; Back</a
+      >
+    </div>
+  </div>
+</div>
+
+{% endblock %}

@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+{% block body %}
+
+<h2>Your Upcoming Appointments</h2>
+
+<table border="1" cellpadding="8">
+    <tr>
+        <th>ID</th>
+        <th>Patient</th>
+        <th>Date</th>
+        <th>Time</th>
+        <th>Status</th>
+        <th>Actions</th>
+    </tr>
+
+    {% for a in appointments %}
+    <tr>
+        <td>{{ a.id }}</td>
+        <td>{{ a.patient_name }}</td>
+        <td>{{ a.date }}</td>
+        <td>{{ a.time }}</td>
+        <td>{{ a.status }}</td>
+
+        <td>
+            <a href="{{ url_for('update_appointment', appointment_id=a.id) }}"
+               class="btn btn-primary btn-sm">
+               Update
+            </a>
+
+            {% if a.status == 'Pending' %}
+                <a href="{{ url_for('mark_completed', appointment_id=a.id) }}"
+                   class="btn btn-success btn-sm" style="margin-left:5px;">
+                   Mark Completed
+                </a>
+            {% endif %}
+        </td>
+    </tr>
+    {% endfor %}
+</table>
+
+<br>
+
+<a href="{{ url_for('doctor_dashboard') }}" 
+   class="btn btn-outline-secondary btn-sm">
+   &#xF284; Back
+</a>
+
+{% endblock %}

@@ -1,0 +1,29 @@
+{% extends "base.html" %} {% block body %}
+
+<div class="home-bg">
+  <div class="container">
+    <h1>Genexis Superspeciality Hospital</h1>
+    <p>
+       Advancing medical knowledge and improving patient care through a combination of clinical care, research, and education
+    </p>
+
+    <div class="home-options">
+      <a class="home-card" href="{{ url_for('patient_login') }}">
+        <h2>Patient Portal</h2>
+        <p>Book appointments, View history, and Manage your profile.</p>
+      </a>
+
+      <a class="home-card" href="{{ url_for('doctor_login') }}">
+        <h2>Doctor Portal</h2>
+        <p>View appointments, Update treatments, and Track patients.</p>
+      </a>
+
+      <a class="home-card" href="{{ url_for('admin_login') }}">
+        <h2>Admin Portal</h2>
+        <p>Manage doctors, Patients, and Hospital operations.</p>
+      </a>
+    </div>
+  </div>
+</div>
+
+{% endblock %}

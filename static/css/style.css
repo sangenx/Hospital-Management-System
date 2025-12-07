@@ -1,0 +1,530 @@
+
+
+/* home */
+.home-options {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 20px;
+  gap: 16px;
+}
+
+.home-bg .container {
+  max-width: 960px;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: 20px;
+  padding: 24px 28px 32px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+}
+
+
+.home-card {
+  flex: 1;
+  background-color: #5d7d9c;
+  padding: 20px;
+  text-align: center;
+  border-radius: 10px;
+  text-decoration: none;
+  color: #003366;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.15);
+  transition: 0.3s;
+}
+
+.home-card:hover {
+  background-color: #e6edf4;
+  transform: translateY(-5px);
+}
+
+/* Headings */
+.home-card h2 {
+  margin-bottom: 10px;
+}
+
+html,body{
+   height: 100%;
+   margin: 0;
+}
+
+/* all pages style */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f7f7f7;
+  margin: 0;
+  padding: 0;
+}
+
+/* Navigation Bar */
+nav {
+  background-color: #003366;
+  padding: 12px;
+  text-align: left;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-right: 20px;
+  font-weight: bold;
+}
+
+.container-doctor {
+  border-radius: 10px;
+  width: 60%;
+  background: ;
+  padding: 30px;
+  align-self: center;
+}
+
+
+/* Page Container */
+.container {
+  width: 50%;
+  margin: auto;
+  margin-top: 40px;
+  background: white;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+
+}
+
+.logout-btn{ 
+  display: block;
+  margin: 20px auto;
+  width: 150px;
+  background-color: #b00020;
+}
+
+.logout-btn:hover{
+  background-color: #d32f2f;
+}
+
+.container-patientdashboard{
+  justify-self: center;
+
+}
+
+.container-register {
+  padding-left: 100px;
+  padding-right: 900px;
+  padding-top: 10px;
+  padding-bottom: 300px;
+  justify-content: center;
+}
+/*admin container */
+.container-admin {
+  width: 60%;
+  padding-left: 10px;
+  padding-right: 10px;
+  padding-top: 6px;
+  padding-bottom: 2px;
+  margin: auto;
+  margin-top: 40px;
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.2);
+}
+.container-admin:hover {
+  background-color: darkgray;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+  transition-duration: 0.5s;
+  transition-timing-function: ease-in-out;
+  transition-delay: 0.12s;
+}
+
+.container-patient-dashboard{
+  width: 60%;
+  padding-left: 10px;
+  padding-right: 10px;
+  padding-top: 6px;
+  padding-bottom: 2px;
+  margin: auto;
+  margin-top: 40px;
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.2);
+}
+
+.container-admin-appointment{
+  width: 60%;
+  padding-left: 10px;
+  padding-right: 10px;
+  padding-top: 6px;
+  padding-bottom: 2px;
+  margin: auto;
+  margin-top: 40px;
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.2);
+}
+
+.contaier-admin-dashboard{
+  width: 60%;
+  padding-left: 10px;
+  padding-right: 10px;
+  padding-top: 6px;
+  padding-bottom: 2px;
+  margin: auto;
+  margin-top: 40px;
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.2);
+}
+.contianer-doctorlogin {
+  padding-left: 5px;
+  padding-bottom: 10px;
+  padding-right: 5px;
+  padding-top: 10px;
+  border-radius: 10px;
+  margin: auto;
+}
+.container-doctorlogin:hover {
+  background-color: darkgray;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+  transition-duration: 0.5s;
+  transition-timing-function: ease-in-out;
+  transition-delay: 0.12s;
+}
+
+.container-patientlogin {
+  padding-left: 5px;
+  padding-bottom: 10px;
+  padding-right: 5px;
+  padding-top: 10px;
+  border-radius: 10px;
+  margin: auto;
+}
+.container-patientlogin:hover {
+  background-color: darkgray;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+  transition-duration: 0.5s;
+  transition-timing-function: ease-in-out;
+  transition-delay: 0.12s;
+}
+
+h1,
+h2 {
+  color: #003366;
+}
+
+button,
+.btn {
+  padding: 10px 20px;
+  background-color: #003366;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover,
+.btn:hover {
+  background-color: #0055aa;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+table th {
+  background-color: #003366;
+  color: white;
+  padding: 10px;
+}
+
+table td {
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+/* below two for background image admin_login  page*/
+.login-wrapper {
+  min-height: 100vh; /* full screen height */
+  background-size: cover; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.login-card {
+  background: rgba(255, 255, 255, 0.7); /* slight transparency */
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  max-width: 500px;
+  transition: background 0.3s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.login-card-admin-patient-history{
+    background: rgba(255, 255, 255, 0.7); /* slight transparency */
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+  width:  1000px;
+  max-width: 500px;
+  transition: background 0.3s ease, transform 0.2s ease, box-shadow 0.2s ease;
+
+}
+
+.medical-history-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.medical-history-table th,
+.medical-history-table td {
+    padding: 12px;
+    vertical-align: top;
+    border: 1px solid #ccc;
+    word-wrap: break-word;       
+    white-space: normal;        
+}
+
+
+.prescription-col{
+  width:200px;
+  word-break: break-word;
+}
+
+.button-menu{
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+}
+
+
+
+.doctor-bg{
+  background: url("/static/images/soundhar.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.patient-bg{
+  background: url("/static/images/Iba.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.admin-bg {
+  background: url("/static/images/santhosh.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.Add-doctor-bg{
+  background: url("/static/images/San.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+
+.edit-doctor-bg{
+  min-height: calc(100vh - 60px); /* image cover */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 16px;
+
+  background: url("/static/images/Kavi.jpeg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.doctor-dashboard-bg{
+  min-height: calc(100vh - 60px); /*image cover */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 16px;
+
+  background: url("/static/images/pedia-bg.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.maindoctor-bg{
+  min-height: calc(100vh - 60px); /*image cover */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 16px;
+
+  background: url("/static/images/microscope.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.home-bg{
+  min-height: calc(100vh - 60px); /* It will cover full page(image) */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 16px;
+
+  background: url("/static/images/surya.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.appointment-bg{
+  background: url("/static/images/stethoscope.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.patient-list-bg{
+  min-height: calc(100vh - 60px); /*it will cover full page(image)*/
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 16px;
+
+  background: url("/static/images/cardio-bg.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.patient-dashboard-bg{
+  min-height: calc(100vh - 60px); /*it will cover full page(image)*/
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 16px;
+
+  background: url("/static/images/narendra.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+
+
+
+
+
+.backbutton {
+  background-color: darkslategray;
+}
+
+.page-wrapper {
+  min-height: calc(100vh-70px);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 15px;
+  background: #4b4f57;
+}
+
+.dashboard-card{
+    background: #7b7878;
+    border-radius: 16px;
+    padding: 24px 28px;
+    box-shadow: 0 10px 28px rgba(0,0,0,0.12);
+    max-width: 700px;
+    width: 100%;
+}
+
+.form-card {
+  width: 100%;
+  max-width: 650px;
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 24px 28px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+.form-card-header h2 {
+  margin: 0 0 6px;
+  color: #0b3d91;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+}
+.page-wrapper-doctor {
+  min-height: calc(100vh-70px);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 15px;
+  background: rgba(0,0,0,0.5);
+}
+.login-card-doctor {
+  background: rgba(255, 255, 255, 0.5); 
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  max-width: 500px;
+  transition: background 0.3s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+
+.doctor-list-page * {
+    font-weight: 600;       
+    color: hsla(0, 0%, 97%, 0.948);         
+}
+.doctor-list-page th {
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+
+.doctor-list-page td {
+    background: #1d3038;
+    font-weight: 600;
+}
+
+
+.doctor-list-page h2 {
+    font-weight: 700;
+    color: #6c98b9;
+}
+
+.stats-container{
+  display:flex;
+  justify-content: center;
+  gap:40px;
+  margin-top:20px;
+}
+
+.stats-card{
+  width:180px;
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow:0 4px 10px rgba(0, 0, 0, 2);
+}
+
+.stats-card h3{
+  font-size: 40px;
+  margin: 0;
+  color: #003366;
+}
+
+.stats-card p{
+  margin-top: 5px;
+  font-size: 18px;
+  white-space: normal;
+}

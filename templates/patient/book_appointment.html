@@ -1,0 +1,38 @@
+{% extends "base.html" %} {% block body %}
+
+<div class="container-admin-appointment appointment-bg">
+  <h2>Book Appointment</h2>
+
+  <form method="POST">
+    <label>Select Doctor:</label>
+    <select name="doctor_id" required>
+      {% for d in doctors %}
+      <option value="{{d.id}}">{{d.name}} , {{d.specialization}}</option>
+      {% endfor %}
+    </select>
+    <br /><br />
+
+    <label>Description</label>
+    <input type="description" name="description" required /><br><br>
+
+    <label>Date</label>
+    <input type="date" name="date" required /><br /><br />
+
+    <label>Time</label>
+    <input type="time" name="time" required /><br />
+    <br />
+
+    <button type="submit">Book Appointment</button>
+  </form>
+
+  <br />
+  <a
+    href="{{url_for('patient_dashboard')}}"
+    class="btn btn-outline-secondary btn-sm"
+    clas="dash btn logout-btn"
+  >
+    &#xF284; Back</a
+  >
+</div>
+
+{% endblock %}

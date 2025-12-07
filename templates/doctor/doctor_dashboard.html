@@ -1,0 +1,27 @@
+{% extends "base.html" %} {% block body_class %}{{ bg_class }}{% endblock %} {%
+block body %}
+
+<div class="maindoctor-bg">
+  <div>
+    <div class="login-card">
+      <h2>Welcome, {{ doctor.name }}</h2><br><br>
+
+      <a
+        href="{{ url_for('view_doctor_appointments') }}"
+        class="btn btn-primary"
+        >View Appointments</a
+      ><br><br>
+
+      <div class="logout-wrapper">
+        <a
+          href="{{ url_for('doctor_logout') }}"
+          class="btn btn-danger logout-btn"
+        >
+          Logout
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% endblock %}

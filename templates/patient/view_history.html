@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+
+{% block body %}
+
+<h2>Medical History</h2>
+
+<table border="1" cellpadding="8">
+  <tr>
+    <th>Appointment ID</th>
+    <th>Doctor</th>
+    <th>Date</th>
+    <th>Diagnosis</th>
+    <th>Prescription</th>
+    <th>Known Case</th>
+    <th>Under Medication</th>
+    <th>Past History</th>
+  </tr>
+
+  {% for item in history %}
+  <tr>
+    <td>{{item.appointment_id}}</td>
+    <td>{{item.doctor_name}}</td>
+    <td>{{item.date}}</td>
+    <td>{{item.diagnosis}}</td>
+    <td>{{item.prescription}}</td>
+    <td>{{item.known_case}}</td>
+    <td>{{item.under_medication}}</td>
+    <td>{{item.past_history}}</td>
+  </tr>
+  {% endfor %}
+</table>
+
+<br>
+<a href="{{url_for('patient_dashboard')}}" class="btn btn-outline-secondary btn-sm"> &#xF284; Back</a>
+
+
+
+
+{% endblock %}
